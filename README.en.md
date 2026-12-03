@@ -45,6 +45,9 @@ This repo has two parts: (1) **general lessons for running AI agents unattended*
 | L-108 | Changing the preview image URL (host, path, content hash) and redeploying refreshed a messenger link preview without a cache reset (cause is an assumption) |
 | L-109 | Direct-file deploy tools: do not inline big binaries (host the image elsewhere); skip install/build for build-less static pages |
 | L-115 | An unattended interactive CLI can hang on a new startup prompt and loop under a supervisor; pin the answer with a flag and keep the stuck screen (Claude Code specific) |
+| L-116 | For unattended connector calls, let hooks fill the payload and pin the target; the model only triggers the call |
+| L-117 | Two assistants: one shared document as the channel, verify with planted errors and item counts, then split back end and front end |
+| L-118 | Prove your search tool's coverage before calling another agent's report fabricated (cause is an assumption) |
 | L-104 | Wait and retry on usage limits; judge health by "completion records", not stale exit codes; make sentinel-output checks tolerant |
 
 ## Design in four sentences

@@ -59,6 +59,9 @@
 | [L-108](docs/lessons/L-108-link-preview-refresh-by-url-change.md) | 범용 | 이미지 주소를 바꿔 배포하면 메신저 미리보기가 초기화 없이 갱신될 수 있다(원인은 추정) |
 | [L-109](docs/lessons/L-109-direct-file-deploy-binary-and-install-step.md) | 범용 | 파일 직접 전달 배포는 큰 이진 파일을 인라인으로 보내지 말고, 빌드 없는 정적 페이지는 설치·빌드를 건너뛴다 |
 | [L-115](docs/lessons/L-115-unattended-tui-blocked-by-new-startup-prompt.md) | 환경 특화(Claude Code) | 무인 상시 세션이 새 시작 확인창에 멈추면 재시작 루프가 된다. 옵션으로 답을 고정하고 멈춘 화면을 남긴다 |
+| [L-116](docs/lessons/L-116-hook-fills-tool-input-model-only-calls.md) | 범용 | 무인 LLM의 커넥터 호출은 본문·대상을 훅이 채우고 모델은 부르기만 한다 |
+| [L-117](docs/lessons/L-117-two-assistants-split-by-backend-frontend.md) | 범용 | AI 비서 둘은 공유 문서를 통로로, 심은 오류·건수 대조로 검증한 뒤 역할을 나눈다 |
+| [L-118](docs/lessons/L-118-verifier-blind-spot-before-calling-it-fabricated.md) | 범용 | 내 검색 도구에 안 보인다고 상대의 보고를 지어냈다고 판단하지 않는다(원인은 추정) |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
