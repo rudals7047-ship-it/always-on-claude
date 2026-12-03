@@ -58,6 +58,7 @@
 | [L-107](docs/lessons/L-107-ui-automation-needs-window-state.md) | 환경 특화(macOS) | 화면(접근성) 기반 읽기는 앱 창이 열려 있어야 하고, 모호한 오류는 원인 문장으로 번역한다 |
 | [L-108](docs/lessons/L-108-link-preview-refresh-by-url-change.md) | 범용 | 이미지 주소를 바꿔 배포하면 메신저 미리보기가 초기화 없이 갱신될 수 있다(원인은 추정) |
 | [L-109](docs/lessons/L-109-direct-file-deploy-binary-and-install-step.md) | 범용 | 파일 직접 전달 배포는 큰 이진 파일을 인라인으로 보내지 말고, 빌드 없는 정적 페이지는 설치·빌드를 건너뛴다 |
+| [L-115](docs/lessons/L-115-unattended-tui-blocked-by-new-startup-prompt.md) | 환경 특화(Claude Code) | 무인 상시 세션이 새 시작 확인창에 멈추면 재시작 루프가 된다. 옵션으로 답을 고정하고 멈춘 화면을 남긴다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
