@@ -62,6 +62,8 @@
 | [L-116](docs/lessons/L-116-hook-fills-tool-input-model-only-calls.md) | 범용 | 무인 LLM의 커넥터 호출은 본문·대상을 훅이 채우고 모델은 부르기만 한다 |
 | [L-117](docs/lessons/L-117-two-assistants-split-by-backend-frontend.md) | 범용 | AI 비서 둘은 공유 문서를 통로로, 심은 오류·건수 대조로 검증한 뒤 역할을 나눈다 |
 | [L-118](docs/lessons/L-118-verifier-blind-spot-before-calling-it-fabricated.md) | 범용 | 내 검색 도구에 안 보인다고 상대의 보고를 지어냈다고 판단하지 않는다(원인은 추정) |
+| [L-129](docs/lessons/L-129-headless-tools-off-still-loads-connectors.md) | 범용 | 예약 실행의 "도구 끔" 호출에도 커넥터 도구가 실려 사용 한도를 소진할 수 있다. 예약 전에 1회 토큰을 잰다 |
+| [L-130](docs/lessons/L-130-desktop-app-silent-update-stops-sessions.md) | 환경 특화 | 데스크톱 앱의 자동 업데이트 재시작이 앱 안 세션을 멈춘다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
