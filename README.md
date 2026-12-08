@@ -64,6 +64,7 @@
 | [L-118](docs/lessons/L-118-verifier-blind-spot-before-calling-it-fabricated.md) | 범용 | 내 검색 도구에 안 보인다고 상대의 보고를 지어냈다고 판단하지 않는다(원인은 추정) |
 | [L-129](docs/lessons/L-129-headless-tools-off-still-loads-connectors.md) | 범용 | 예약 실행의 "도구 끔" 호출에도 커넥터 도구가 실려 사용 한도를 소진할 수 있다. 예약 전에 1회 토큰을 잰다 |
 | [L-130](docs/lessons/L-130-desktop-app-silent-update-stops-sessions.md) | 환경 특화 | 데스크톱 앱의 자동 업데이트 재시작이 앱 안 세션을 멈춘다 |
+| [L-131](docs/lessons/L-131-public-repo-commit-author-email.md) | 범용 | 공개 저장소는 커밋 작성자 주소도 공개된다. 푸시 전 점검에 git 기록을 넣는다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
