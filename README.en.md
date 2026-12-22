@@ -39,6 +39,7 @@ This repo has two parts: (1) **general lessons for running AI agents unattended*
 | L-101 | Approval fatigue is a workflow/policy problem before it is an allow-list problem |
 | L-102 | Consolidate reports to two a day; keep watchers separate |
 | L-103 | Keep operational logs outside the user library — a cleaner app can wipe them |
+| L-104 | Wait and retry on usage limits; judge health by "completion records", not stale exit codes; make sentinel-output checks tolerant |
 | L-105 | Narrow the tool list on unattended runs (no send/delete/web); keep approvals for human-attended sessions |
 | L-106 | Keep link-preview titles short; previews are cached per URL string, so resend with a changed URL after fixing |
 | L-107 | UI (accessibility) based reading needs the app window open; translate vague errors into a cause plus the action the user should take (macOS-specific) |
@@ -48,7 +49,11 @@ This repo has two parts: (1) **general lessons for running AI agents unattended*
 | L-116 | For unattended connector calls, let hooks fill the payload and pin the target; the model only triggers the call |
 | L-117 | Two assistants: one shared document as the channel, verify with planted errors and item counts, then split back end and front end |
 | L-118 | Prove your search tool's coverage before calling another agent's report fabricated (cause is an assumption) |
-| L-104 | Wait and retry on usage limits; judge health by "completion records", not stale exit codes; make sentinel-output checks tolerant |
+| L-129 | A scheduled call with "tools off" can still load every connector tool and drain your usage limit; measure the tokens of one run before scheduling it |
+| L-130 *(desktop app)* | A desktop app that restarts itself to update stops the sessions running inside it |
+| L-131 | In a public repo the commit author address is public too; include git history in the pre-push privacy scan |
+| L-177 | A shell function ending in a false `test && command` makes a successful job look failed; return 0 explicitly on success paths, and put the cause, not a code, in failure alerts |
+| L-178 | Before delegating to a second assistant, test it on material that does not contain your own answer; after handing over, keep checking its reports against the source |
 
 ## Design in four sentences
 1. Act first and report afterward for reversible things; require human approval only for irreversible ones (send, delete, money, permissions).
