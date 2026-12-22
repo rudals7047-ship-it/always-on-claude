@@ -65,6 +65,8 @@
 | [L-129](docs/lessons/L-129-headless-tools-off-still-loads-connectors.md) | 범용 | 예약 실행의 "도구 끔" 호출에도 커넥터 도구가 실려 사용 한도를 소진할 수 있다. 예약 전에 1회 토큰을 잰다 |
 | [L-130](docs/lessons/L-130-desktop-app-silent-update-stops-sessions.md) | 환경 특화 | 데스크톱 앱의 자동 업데이트 재시작이 앱 안 세션을 멈춘다 |
 | [L-131](docs/lessons/L-131-public-repo-commit-author-email.md) | 범용 | 공개 저장소는 커밋 작성자 주소도 공개된다. 푸시 전 점검에 git 기록을 넣는다 |
+| [L-177](docs/lessons/L-177-shell-function-last-status-false-failure.md) | 범용 | 셸 함수 끝의 조건식 때문에 성공한 예약 작업이 실패로 기록된다. 성공 경로도 0을 명시한다 |
+| [L-178](docs/lessons/L-178-blind-test-before-delegating-to-second-assistant.md) | 범용 | 두 번째 비서에게 넘길 때는 내 답을 뺀 자료로 시험하고, 넘긴 뒤에도 원본과 대조한다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
