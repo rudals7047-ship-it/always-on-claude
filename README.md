@@ -67,6 +67,7 @@
 | [L-131](docs/lessons/L-131-public-repo-commit-author-email.md) | 범용 | 공개 저장소는 커밋 작성자 주소도 공개된다. 푸시 전 점검에 git 기록을 넣는다 |
 | [L-177](docs/lessons/L-177-shell-function-last-status-false-failure.md) | 범용 | 셸 함수 끝의 조건식 때문에 성공한 예약 작업이 실패로 기록된다. 성공 경로도 0을 명시한다 |
 | [L-178](docs/lessons/L-178-blind-test-before-delegating-to-second-assistant.md) | 범용 | 두 번째 비서에게 넘길 때는 내 답을 뺀 자료로 시험하고, 넘긴 뒤에도 원본과 대조한다 |
+| [L-185](docs/lessons/L-185-look-up-before-asking-or-estimating.md) | 범용 | 비서가 찾을 수 있는 정보는 묻거나 추정하지 말고 먼저 찾아 답에 넣는다. "확인하지 못함"은 원본 화면까지 본 뒤에 쓴다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.

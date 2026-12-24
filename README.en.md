@@ -54,6 +54,7 @@ This repo has two parts: (1) **general lessons for running AI agents unattended*
 | L-131 | In a public repo the commit author address is public too; include git history in the pre-push privacy scan |
 | L-177 | A shell function ending in a false `test && command` makes a successful job look failed; return 0 explicitly on success paths, and put the cause, not a code, in failure alerts |
 | L-178 | Before delegating to a second assistant, test it on material that does not contain your own answer; after handing over, keep checking its reports against the source |
+| L-185 | If the assistant can look something up, it should do so before asking or estimating, and include it in the answer; say "could not verify" only after opening the primary source |
 
 ## Design in four sentences
 1. Act first and report afterward for reversible things; require human approval only for irreversible ones (send, delete, money, permissions).
