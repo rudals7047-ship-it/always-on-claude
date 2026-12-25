@@ -55,6 +55,9 @@ This repo has two parts: (1) **general lessons for running AI agents unattended*
 | L-177 | A shell function ending in a false `test && command` makes a successful job look failed; return 0 explicitly on success paths, and put the cause, not a code, in failure alerts |
 | L-178 | Before delegating to a second assistant, test it on material that does not contain your own answer; after handing over, keep checking its reports against the source |
 | L-185 | If the assistant can look something up, it should do so before asking or estimating, and include it in the answer; say "could not verify" only after opening the primary source |
+| L-191 | Calendar entries without a time zone hold local wall-clock time; reading them as UTC shifts them by the offset, and a check that compares only dates will not notice |
+| L-192 | Another assistant may pack several facts into one line; split it, and accept an answer for same-named events only when both date and time match |
+| L-193 | Dates computed from a usual rule (such as when booking opens) need a check of the operator's recent notices first; if unsure, keep the reminder and say so in its title |
 
 ## Design in four sentences
 1. Act first and report afterward for reversible things; require human approval only for irreversible ones (send, delete, money, permissions).

@@ -68,6 +68,9 @@
 | [L-177](docs/lessons/L-177-shell-function-last-status-false-failure.md) | 범용 | 셸 함수 끝의 조건식 때문에 성공한 예약 작업이 실패로 기록된다. 성공 경로도 0을 명시한다 |
 | [L-178](docs/lessons/L-178-blind-test-before-delegating-to-second-assistant.md) | 범용 | 두 번째 비서에게 넘길 때는 내 답을 뺀 자료로 시험하고, 넘긴 뒤에도 원본과 대조한다 |
 | [L-185](docs/lessons/L-185-look-up-before-asking-or-estimating.md) | 범용 | 비서가 찾을 수 있는 정보는 묻거나 추정하지 말고 먼저 찾아 답에 넣는다. "확인하지 못함"은 원본 화면까지 본 뒤에 쓴다 |
+| [L-191](docs/lessons/L-191-floating-time-read-as-utc-and-date-only-check.md) | 범용 | 시간대가 없는 일정을 UTC로 읽으면 시차만큼 어긋난다. 날짜만 비교하는 검증은 이를 놓치므로 시각까지 대조한다 |
+| [L-192](docs/lessons/L-192-mixed-facts-in-one-line-from-other-assistant.md) | 범용 | 다른 비서의 답은 한 줄에 여러 사실이 섞여 온다. 나눠 읽고, 날짜와 시각이 모두 맞을 때만 확인된 것으로 본다 |
+| [L-193](docs/lessons/L-193-computed-date-needs-recent-notice-check.md) | 범용 | 규칙으로 계산한 날짜(예매 시작일 등)는 운영사의 최근 공지를 확인한 뒤 등록한다. 확정 전이면 알림을 남기고 불확실하다고 적는다 |
 
 ## 라이선스
 이 문서는 [CC BY 4.0](LICENSE)입니다. 출처만 밝히면 자유롭게 공유·수정할 수 있습니다.
